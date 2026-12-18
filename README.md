@@ -49,3 +49,7 @@ parts = { git = "https://github.com/timroboticus/parts", tag = "v0.4.1" }
 
 Your own catalog works the same way: `PartCatalog::load_dir("my-catalog")` and `merge` it with
 `parts::catalog()`.
+
+## License
+
+[MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
