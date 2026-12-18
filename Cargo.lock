@@ -2771,8 +2771,8 @@ dependencies = [
 
 [[package]]
 name = "engine"
-version = "0.3.0"
-source = "git+https://github.com/timroboticus/engine?tag=v0.3.0#554500f803e65995d61ccc3a770e190d53ace528"
+version = "0.3.1"
+source = "git+https://github.com/timroboticus/engine?tag=v0.3.1#833d6d26d40c1a76a844d1f1b26601f1a1409f91"
 dependencies = [
  "avian3d",
  "bevy",
@@ -4777,7 +4777,7 @@ checksum = "947f833aaa585cf12b8ec7c0476c98784c49f33b861376ffc84ed92adebf2aba"
 
 [[package]]
 name = "parts"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "engine",
 ]
