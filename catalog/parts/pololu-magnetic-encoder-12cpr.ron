@@ -1,0 +1,17 @@
+(
+    id: "pololu-magnetic-encoder-12cpr",
+    name: "Magnetic encoder for micro metal gearmotors, 12 CPR",
+    manufacturer: "Pololu",
+    datasheet: "https://www.pololu.com/product/4761",
+    notes: "Quadrature hall-effect encoder on the motor's extended shaft: 12 counts per motor revolution, so 12 x gear ratio per output revolution. Supply range 2.7-18 V and supply current are from memory of Pololu's page; verify.",
+    mass_kg: 0.0005,
+    size_m: (0.012, 0.003, 0.010),
+    material: "fr4",
+    pins: {
+        "VCC": PowerIn,
+        "A": Signal(dir: Out, level: Rail("VCC")),
+        "B": Signal(dir: Out, level: Rail("VCC")),
+    },
+    power: [(pin: "VCC", min_v: 2.7, max_v: 18.0, current_a: 0.005)],
+    model: Encoder(interface: ["A", "B"], counts_per_motor_rev: 12.0),
+)

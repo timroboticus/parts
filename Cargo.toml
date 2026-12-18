@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+engine = { git = "https://github.com/timroboticus/engine", tag = "v0.2.0" }
 
 [lints.clippy]
 all = { level = "warn", priority = -1 }

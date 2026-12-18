@@ -1,0 +1,20 @@
+(
+    id: "pololu-mmg-100-hp-6v",
+    name: "100:1 Micro Metal Gearmotor HP 6V (extended shaft)",
+    manufacturer: "Pololu",
+    datasheet: "https://www.pololu.com/product/2214/specs",
+    notes: "At 6 V: 310 rpm and 0.10 A free-running, 1.7 kg*cm (0.167 N*m) and 1.6 A at stall (stall values extrapolated by Pololu). Gear ratio 100.37:1. Rotor inertia is not published: estimated from rotor size (about 2e-8 kg*m2).",
+    mass_kg: 0.0095,
+    size_m: (0.012, 0.010, 0.034),
+    material: "steel",
+    pins: { "M": Motor },
+    model: DcMotor(
+        rated_v: 6.0,
+        free_speed_rpm: 310.0,
+        free_current_a: 0.10,
+        stall_torque_nm: 0.1667,
+        stall_current_a: 1.6,
+        gear_ratio: 100.37,
+        rotor_inertia_kg_m2: 2e-8,
+    ),
+)

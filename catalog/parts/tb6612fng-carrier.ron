@@ -1,0 +1,37 @@
+(
+    id: "tb6612fng-carrier",
+    name: "TB6612FNG dual motor driver carrier",
+    manufacturer: "Toshiba (IC), Pololu #713 / SparkFun carrier",
+    datasheet: "https://toshiba.semicon-storage.com/info/docget.jsp?did=10660",
+    notes: "VM 2.5-13.5 V recommended (15 V absolute), VCC 2.7-5.5 V, 1.2 A average and 3.2 A peak per channel. IN1/IN2 select CW/CCW/short brake/stop, PWM low = short brake, STBY low = standby. Logic supply current is an estimate.",
+    mass_kg: 0.002,
+    size_m: (0.0203, 0.003, 0.0203),
+    material: "fr4",
+    pins: {
+        "VM": PowerIn,
+        "VCC": PowerIn,
+        "AIN1": Signal(dir: In, level: Rail("VCC")),
+        "AIN2": Signal(dir: In, level: Rail("VCC")),
+        "PWMA": Signal(dir: In, level: Rail("VCC")),
+        "BIN1": Signal(dir: In, level: Rail("VCC")),
+        "BIN2": Signal(dir: In, level: Rail("VCC")),
+        "PWMB": Signal(dir: In, level: Rail("VCC")),
+        "STBY": Signal(dir: In, level: Rail("VCC")),
+        "AOUT": Motor,
+        "BOUT": Motor,
+    },
+    power: [
+        (pin: "VM", min_v: 2.5, max_v: 13.5, current_a: 0.0),
+        (pin: "VCC", min_v: 2.7, max_v: 5.5, current_a: 0.002),
+    ],
+    model: MotorDriver(
+        motor_supply: "VM",
+        standby: Some("STBY"),
+        continuous_current_a: 1.2,
+        peak_current_a: 3.2,
+        channels: [
+            (in1: "AIN1", in2: "AIN2", pwm: "PWMA", out: "AOUT"),
+            (in1: "BIN1", in2: "BIN2", pwm: "PWMB", out: "BOUT"),
+        ],
+    ),
+)

@@ -1,0 +1,21 @@
+// Friction is per material; the engine averages the two surfaces in contact.
+// That approximates pair coefficients (e.g. rubber 0.9 + concrete 0.7 -> 0.8, within the
+// published 0.6-0.85 for dry rubber on concrete).
+[
+    (id: "rubber", density_kg_m3: 1100.0, friction: 0.9, restitution: 0.5,
+     source: "https://engineeringtoolbox.com/friction-coefficients-d_778.html"),
+    (id: "abs", density_kg_m3: 1050.0, friction: 0.4, restitution: 0.3,
+     source: "typical ABS density 1.04-1.06 g/cm3"),
+    (id: "pla", density_kg_m3: 1240.0, friction: 0.4, restitution: 0.3,
+     source: "typical PLA density 1.24 g/cm3"),
+    (id: "aluminium-6061", density_kg_m3: 2700.0, friction: 0.5, restitution: 0.3,
+     source: "6061-T6 density 2.70 g/cm3"),
+    (id: "steel", density_kg_m3: 7850.0, friction: 0.6, restitution: 0.4,
+     source: "carbon steel density 7.85 g/cm3"),
+    (id: "plywood", density_kg_m3: 600.0, friction: 0.5, restitution: 0.3,
+     source: "typical softwood plywood 500-700 kg/m3"),
+    (id: "concrete", density_kg_m3: 2400.0, friction: 0.7, restitution: 0.2,
+     source: "normal-weight concrete about 2400 kg/m3"),
+    (id: "fr4", density_kg_m3: 1850.0, friction: 0.4, restitution: 0.3,
+     source: "FR-4 PCB laminate 1.85 g/cm3"),
+]

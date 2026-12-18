@@ -1,0 +1,23 @@
+(
+    id: "samsung-25r-2s1p-pack",
+    name: "2S1P Li-ion pack, 2x Samsung INR18650-25R in a holder",
+    manufacturer: "Samsung SDI (cells)",
+    datasheet: "https://www.kiwiquads.co.nz/wp-content/uploads/INR18650-25R-datasheet.pdf",
+    notes: "Cell: 2500 mAh at 0.2C to 2.5 V, nominal 3.6 V, charge 4.2 V, DC impedance <= 30 mOhm, 20 A continuous. OCV curve is a typical NMC curve (estimate). Holder mass estimated.",
+    mass_kg: 0.105,
+    size_m: (0.077, 0.021, 0.041),
+    material: "abs",
+    pins: { "+": PowerOut(Battery) },
+    model: Battery(
+        series: 2,
+        parallel: 1,
+        cell_capacity_ah: 2.5,
+        cell_internal_resistance_ohm: 0.025,
+        cell_cutoff_v: 2.5,
+        max_discharge_a: 20.0,
+        cell_ocv_curve: [
+            (0.0, 3.0), (0.05, 3.3), (0.1, 3.45), (0.2, 3.55), (0.3, 3.62), (0.4, 3.68),
+            (0.5, 3.74), (0.6, 3.82), (0.7, 3.9), (0.8, 3.98), (0.9, 4.07), (1.0, 4.2),
+        ],
+    ),
+)

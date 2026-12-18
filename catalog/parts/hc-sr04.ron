@@ -1,0 +1,25 @@
+(
+    id: "hc-sr04",
+    name: "HC-SR04 ultrasonic distance sensor",
+    manufacturer: "generic",
+    datasheet: "https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf",
+    notes: "5 V supply, 15 mA working current, 2-400 cm, 15 degree measuring angle (some datasheets say 30 degrees overall, under 15 effective), 3 mm resolution, use a >60 ms measurement cycle. ECHO is a 5 V output. TRIG reads 3.3 V as high in practice (threshold not specified; estimate 2.0 V).",
+    mass_kg: 0.0085,
+    size_m: (0.045, 0.020, 0.015),
+    material: "fr4",
+    pins: {
+        "VCC": PowerIn,
+        "TRIG": Signal(dir: In, level: Fixed(high_v: 5.0, max_in_v: 5.5, min_high_v: 2.0)),
+        "ECHO": Signal(dir: Out, level: Fixed(high_v: 5.0, max_in_v: 5.5, min_high_v: 2.0)),
+    },
+    power: [(pin: "VCC", min_v: 4.5, max_v: 5.5, current_a: 0.015)],
+    model: RangeSensor(
+        interface: ["TRIG", "ECHO"],
+        min_range_m: 0.02,
+        max_range_m: 4.0,
+        fov_deg: 15.0,
+        rate_hz: 16.0,
+        noise_fraction: 0.005,
+        resolution_m: 0.003,
+    ),
+)

@@ -1,0 +1,23 @@
+(
+    id: "gy-521-mpu6050",
+    name: "GY-521 MPU-6050 6-axis IMU breakout",
+    manufacturer: "InvenSense/TDK (sensor), generic GY-521 board",
+    datasheet: "https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/",
+    notes: "MPU-6050: VDD 2.375-3.46 V, 3.8-3.9 mA with all axes on, accel noise 400 ug/sqrt(Hz), gyro noise 0.005 dps/sqrt(Hz), default ranges +-2 g and +-250 dps, I2C 0x68 with AD0 low. The GY-521 board has a 3.3 V LDO (VCC 3-5 V) and pull-ups to its 3.3 V rail; at 3.3 V in the rail is marginal. Current includes the power LED (estimate). End-of-life part; ICM-42670-P is the replacement.",
+    mass_kg: 0.002,
+    size_m: (0.021, 0.003, 0.016),
+    material: "fr4",
+    pins: {
+        "VCC": PowerIn,
+        "I2C": I2c(address: Some(0x68), level: Fixed(high_v: 3.3, max_in_v: 3.8, min_high_v: 2.3)),
+    },
+    power: [(pin: "VCC", min_v: 3.0, max_v: 5.5, current_a: 0.006)],
+    model: Imu(
+        interface: ["I2C"],
+        rate_hz: 200.0,
+        accel_range_g: 2.0,
+        gyro_range_dps: 250.0,
+        accel_noise_g_per_sqrt_hz: 0.0004,
+        gyro_noise_dps_per_sqrt_hz: 0.005,
+    ),
+)

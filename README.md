@@ -1,22 +1,48 @@
 # parts
 
-TODO: one paragraph on what this module does.
+A catalog of real-world parts and materials for the [robots engine](https://github.com/timroboticus/engine),
+as data. Each part is one RON file transcribed from its datasheet; the engine supplies the
+behaviour (`Model`) and checks how parts are wired.
+
+## Contents
+
+| Part | Model | Notes |
+| --- | --- | --- |
+| `samsung-25r-2s1p-pack` | Battery | 2× INR18650-25R, 7.2 V nominal, 8.4 V full |
+| `lm2596-buck-5v` | Passive (regulator) | 4.5–40 V → 5 V, 2 A, ~80% efficient |
+| `esp32-devkitc` | Microcontroller | 5 V in, 3.3 V logic, onboard LDO, 16 PWM, I2C |
+| `tb6612fng-carrier` | MotorDriver | 2 channels, VM ≤ 13.5 V, 1.2 A (3.2 A peak) |
+| `pololu-mmg-100-hp-6v` | DcMotor | 310 rpm, 0.167 N·m stall at 6 V, 100.37:1 |
+| `pololu-magnetic-encoder-12cpr` | Encoder | 12 counts per motor revolution |
+| `vl53l0x-breakout` | RangeSensor | ToF, 2 m, 25°, I2C 0x29 at VIN level |
+| `hc-sr04` | RangeSensor | Ultrasonic, 4 m, 15°, **5 V ECHO** |
+| `bss138-level-shifter-4ch` | LevelShifter | LV ↔ HV, 4 channels |
+| `gy-521-mpu6050` | Imu | ±2 g / ±250 dps, I2C 0x68 |
+
+Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4.
 
 ## Public API
 
-Everything other modules and users may rely on. If it's not listed here, it's internal.
-
-- TODO
-
-## Usage
+- `parts::catalog() -> PartCatalog`: everything above.
+- `PART_FILES`, `MATERIALS`: the raw RON text.
 
 ```toml
 [dependencies]
-parts = { git = "<repo url>", tag = "v0.1.0" }
+parts = { git = "https://github.com/timroboticus/parts", tag = "v0.1.0" }
 ```
 
-## Development
+## Adding a part (here or in your own catalog)
 
-```sh
-task check   # fmt, clippy, tests
-```
+1. Find the datasheet. Copy `catalog/parts/<similar part>.ron` to `<id>.ron`; the id must match
+   the file name.
+2. Fill in every value from the datasheet, with the URL in `datasheet`. Put anything estimated or
+   uncertain in `notes`, saying so.
+3. Pins: power inputs, power outputs (onboard regulators are `PowerOut(Regulated(..))`), signals
+   with their logic level (`Fixed` volts or `Rail("VCC")` when they follow a supply pin), I2C with
+   its address, motor terminals.
+4. `power`: each supply pin's allowed range and typical current.
+5. `model`: one of the engine's models. If no model fits, the engine needs a new one first.
+6. Add the file to the `files!` list in `src/lib.rs`; `task check` verifies it.
+
+Your own catalog works the same way: `PartCatalog::load_dir("my-catalog")` and `merge` it with
+`parts::catalog()`.

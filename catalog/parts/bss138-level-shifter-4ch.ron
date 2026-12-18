@@ -1,0 +1,27 @@
+(
+    id: "bss138-level-shifter-4ch",
+    name: "Bi-directional logic level converter, 4 channel (BSS138)",
+    manufacturer: "SparkFun BOB-12009 style",
+    datasheet: "https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide",
+    notes: "BSS138 MOSFETs with 10k pull-ups to each side. LV must be the lower rail (typically 3.3 V), HV the higher (typically 5 V); works down to about 1.8 V on LV. Rail ranges here are conservative estimates.",
+    mass_kg: 0.001,
+    size_m: (0.013, 0.002, 0.016),
+    material: "fr4",
+    pins: {
+        "LV": PowerIn,
+        "HV": PowerIn,
+        "LV1": Signal(dir: InOut, level: Rail("LV")),
+        "LV2": Signal(dir: InOut, level: Rail("LV")),
+        "LV3": Signal(dir: InOut, level: Rail("LV")),
+        "LV4": Signal(dir: InOut, level: Rail("LV")),
+        "HV1": Signal(dir: InOut, level: Rail("HV")),
+        "HV2": Signal(dir: InOut, level: Rail("HV")),
+        "HV3": Signal(dir: InOut, level: Rail("HV")),
+        "HV4": Signal(dir: InOut, level: Rail("HV")),
+    },
+    power: [
+        (pin: "LV", min_v: 1.8, max_v: 3.6, current_a: 0.0),
+        (pin: "HV", min_v: 3.0, max_v: 5.5, current_a: 0.0),
+    ],
+    model: LevelShifter(pairs: [("LV1", "HV1"), ("LV2", "HV2"), ("LV3", "HV3"), ("LV4", "HV4")]),
+)
