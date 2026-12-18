@@ -1,0 +1,33 @@
+(
+    id: "raspberry-pi-5",
+    name: "Raspberry Pi 5 with Active Cooler",
+    manufacturer: "Raspberry Pi",
+    datasheet: "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5/documents/RP-008348-DS-10-raspberry-pi-5-product-brief.pdf",
+    notes: "Shutdown (cpu-crit) and fan start at 50 C with 5 C hysteresis: raspberrypi/linux rpi-6.12.y bcm2712-ds.dtsi and bcm2712-rpi-5-b.dts. Power: 2.8 W idle, 9.7 W with stress-ng, 37.9 GFLOPS Linpack (github.com/geerlingguy/sbc-reviews/issues/21, at the wall, so slightly high). Undervoltage below about 4.63 V, throttling from 80 to 85 C, 3.3 V GPIO (Raspberry Pi documentation). Throttled clock 1.5 of 2.4 GHz. Thermal values derived from raspberrypi.com/news/heating-and-cooling-raspberry-pi-5, assuming 25 C room air: 45 C idle (7 K/W), 62 C loaded with the fan on (3.8 K/W), about 200 s to throttle with the fan unplugged (22 J/K). Inference efficiency from a MobileNetV2 benchmark (300 M MACs in 52 ms, dev.to/tildalice). Estimates: board mass 46 g (not published; cooler 20 g from retail listings), height, 0.5 ms overhead per inference. Boot time is not modelled.",
+    mass_kg: 0.066,
+    size_m: (0.085, 0.017, 0.056),
+    material: "fr4",
+    pins: {
+        "5V": PowerIn,
+        "TX": Signal(dir: Out, level: Fixed(high_v: 3.3, max_in_v: 3.6, min_high_v: 2.0)),
+        "RX": Signal(dir: In, level: Fixed(high_v: 3.3, max_in_v: 3.6, min_high_v: 2.0)),
+    },
+    power: [(pin: "5V", min_v: 4.63, max_v: 5.5, current_a: 0.56)],
+    model: Computer(
+        interface: ["TX", "RX"],
+        supply: "5V",
+        full_load_extra_a: 1.38,
+        gflops: 37.9,
+        inference_efficiency: 0.3,
+        overhead_s: 0.0005,
+        thermal: (
+            resistance_k_per_w: 7.0,
+            fan: Some((on_c: 50.0, off_c: 45.0, resistance_k_per_w: 3.8)),
+            heat_capacity_j_per_k: 22.0,
+            throttle_start_c: 80.0,
+            throttle_full_c: 85.0,
+            throttled_speed: 0.625,
+            shutdown_c: 110.0,
+        ),
+    ),
+)

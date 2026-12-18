@@ -1,0 +1,17 @@
+(
+    id: "pololu-d24v50f5",
+    name: "Pololu 5 V, 5 A step-down regulator (D24V50F5)",
+    manufacturer: "Pololu",
+    datasheet: "https://www.pololu.com/product/2851/specs",
+    notes: "6-38 V in, 5 A continuous (limited by heat), 85-95% efficient (90% used), 0.7 mA quiescent, about 1.2 V dropout at 5 A.",
+    mass_kg: 0.003,
+    size_m: (0.0203, 0.0088, 0.0178),
+    material: "fr4",
+    pins: {
+        "VIN": PowerIn,
+        "OUT": PowerOut(Regulated(from: "VIN", output_v: 5.0, dropout_v: 1.2, max_current_a: 5.0,
+            quiescent_a: 0.0007, efficiency: Some(0.9))),
+    },
+    power: [(pin: "VIN", min_v: 6.0, max_v: 38.0, current_a: 0.0)],
+    model: Passive,
+)
