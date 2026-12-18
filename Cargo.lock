@@ -2629,8 +2629,8 @@ dependencies = [
 
 [[package]]
 name = "engine"
-version = "0.5.0"
-source = "git+https://github.com/timroboticus/engine?tag=v0.5.0#651c575c8ad8a133f76bc5f1bc09f4c7adc98ff7"
+version = "0.5.1"
+source = "git+https://github.com/timroboticus/engine?tag=v0.5.1#103615e05efa1658b1d449bfb62476d923214406"
 dependencies = [
  "bevy",
  "mujoco-rs",
@@ -4528,7 +4528,7 @@ dependencies = [
 
 [[package]]
 name = "parts"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "engine",
 ]
