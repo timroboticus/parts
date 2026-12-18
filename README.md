@@ -29,7 +29,7 @@ Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, pl
 
 ```toml
 [dependencies]
-parts = { git = "https://github.com/timroboticus/parts", tag = "v0.3.0" }
+parts = { git = "https://github.com/timroboticus/parts", tag = "v0.3.1" }
 ```
 
 ## Adding a part (here or in your own catalog)
