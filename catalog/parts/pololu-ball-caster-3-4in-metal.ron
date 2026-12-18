@@ -1,0 +1,11 @@
+(
+    id: "pololu-ball-caster-3-4in-metal",
+    name: "Pololu Ball Caster with 3/4\" Metal Ball (#955)",
+    manufacturer: "Pololu",
+    datasheet: "https://www.pololu.com/product/955/specs",
+    notes: "Total height 0.82\" (20.8 mm) without spacers; the included 1/16\" and 1/8\" spacers add up to 3/16\" (4.8 mm). About 30 g without screws or spacers, most of it the steel ball. Housing footprint not modelled from the drawing: taken as the ball plus a 3 mm wall.",
+    mass_kg: 0.030,
+    size_m: (0.025, 0.0208, 0.025),
+    material: "abs",
+    model: BallCaster(ball_diameter_m: 0.01905, height_m: 0.0208, ball_material: "steel"),
+)

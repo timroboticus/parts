@@ -18,6 +18,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `hc-sr04` | RangeSensor | Ultrasonic, 4 m, 15°, **5 V ECHO** |
 | `bss138-level-shifter-4ch` | LevelShifter | LV ↔ HV, 4 channels |
 | `gy-521-mpu6050` | Imu | ±2 g / ±250 dps, I2C 0x68 |
+| `pololu-ball-caster-3-4in-metal` | BallCaster | 3/4" steel ball, 20.8 mm tall (+4.8 mm spacers) |
 
 Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4.
 
@@ -28,7 +29,7 @@ Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, pl
 
 ```toml
 [dependencies]
-parts = { git = "https://github.com/timroboticus/parts", tag = "v0.2.1" }
+parts = { git = "https://github.com/timroboticus/parts", tag = "v0.3.0" }
 ```
 
 ## Adding a part (here or in your own catalog)

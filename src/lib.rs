@@ -16,6 +16,7 @@ files!(
     "gy-521-mpu6050.ron",
     "hc-sr04.ron",
     "lm2596-buck-5v.ron",
+    "pololu-ball-caster-3-4in-metal.ron",
     "pololu-magnetic-encoder-12cpr.ron",
     "pololu-mmg-100-hp-6v.ron",
     "samsung-25r-2s1p-pack.ron",
