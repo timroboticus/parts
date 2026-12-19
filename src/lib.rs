@@ -30,6 +30,7 @@ files!(
     "pololu-magnetic-encoder-12cpr.ron",
     "pololu-mmg-100-hp-6v.ron",
     "raspberry-pi-5.ron",
+    "realsense-d435i.ron",
     "samsung-25r-2s1p-pack.ron",
     "spektrum-6s-4000mah-30c.ron",
     "tb6612fng-carrier.ron",

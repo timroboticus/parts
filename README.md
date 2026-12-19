@@ -13,6 +13,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `pololu-d24v50f5` | Passive (regulator) | 6–38 V → 5 V, 5 A, ~90% efficient |
 | `raspberry-pi-5` | Computer | With Active Cooler; 2.8 W idle, 9.7 W busy, throttles from 80 °C, one camera port |
 | `camera-module-3-wide` | Camera | 102° wide, IMX708, calibrated from libcamera's tuning file |
+| `realsense-d435i` | Camera | depth 87° × 58°, 0.3 to 3 m, and colour, USB; **colour calibration estimated** |
 | `xpg2-headlight-rcd24` | Lamp | 152 lm white LED with driver, lit while its input is **low** |
 | `esp32-devkitc` | Microcontroller | 5 V in, 3.3 V logic, onboard LDO, 16 PWM, I2C |
 | `tb6612fng-carrier` | MotorDriver | 2 channels, VM ≤ 13.5 V, 1.2 A (3.2 A peak) |
