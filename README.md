@@ -11,7 +11,9 @@ behaviour (`Model`) and checks how parts are wired.
 | `samsung-25r-2s1p-pack` | Battery | 2× INR18650-25R, 7.2 V nominal, 8.4 V full |
 | `lm2596-buck-5v` | Passive (regulator) | 4.5–40 V → 5 V, 2 A, ~80% efficient |
 | `pololu-d24v50f5` | Passive (regulator) | 6–38 V → 5 V, 5 A, ~90% efficient |
-| `raspberry-pi-5` | Computer | With Active Cooler; 2.8 W idle, 9.7 W busy, throttles from 80 °C |
+| `raspberry-pi-5` | Computer | With Active Cooler; 2.8 W idle, 9.7 W busy, throttles from 80 °C, one camera port |
+| `camera-module-3-wide` | Camera | 102° wide, IMX708, calibrated from libcamera's tuning file |
+| `xpg2-headlight-rcd24` | Lamp | 152 lm white LED with driver, lit while its input is **low** |
 | `esp32-devkitc` | Microcontroller | 5 V in, 3.3 V logic, onboard LDO, 16 PWM, I2C |
 | `tb6612fng-carrier` | MotorDriver | 2 channels, VM ≤ 13.5 V, 1.2 A (3.2 A peak) |
 | `pololu-mmg-100-hp-6v` | DcMotor | 310 rpm, 0.167 N·m stall at 6 V, 100.37:1 |
@@ -22,7 +24,8 @@ behaviour (`Model`) and checks how parts are wired.
 | `gy-521-mpu6050` | Imu | ±2 g / ±250 dps, I2C 0x68 |
 | `pololu-ball-caster-3-4in-metal` | BallCaster | 3/4" steel ball, 20.8 mm tall (+4.8 mm spacers) |
 
-Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4.
+Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4,
+satin vinyl flooring (with reflections, for cameras).
 
 ## Public API
 

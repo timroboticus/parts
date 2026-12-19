@@ -1,0 +1,25 @@
+(
+    id: "xpg2-headlight-rcd24",
+    name: "Cree XP-G2 cool white LED on a RECOM RCD-24-0.35 driver",
+    manufacturer: "Cree LED, RECOM",
+    datasheet: "https://www.farnell.com/datasheets/1833244.pdf",
+    notes: "LED: 152 lm at 350 mA and 85 C, 5700 K (XPGBWT-L1-0000-00JE2, digikey.com), 115 degrees, 2.8 V; no lens. Driver: 4.5-36 V in, 350 mA out, 4.5 g, 22.1 x 12.6 x 8.5 mm. Its PWM/ON/OFF input is inverted: lit below 0.6 V or when left open, dark above. PWM dimming is linear only up to 200 Hz, which a camera sees as bands, so switch it on and off instead. The current is for 7.4 V in and 80% efficiency with a single LED, an estimate; the real driver draws more at lower voltage. Estimate: 1.5 g for the LED and its board.",
+    mass_kg: 0.006,
+    size_m: (0.0221, 0.0126, 0.0085),
+    material: "abs",
+    pins: {
+        "VIN": PowerIn,
+        "PWM": Signal(dir: In, level: Fixed(high_v: 3.3, max_in_v: 5.5, min_high_v: 0.6)),
+    },
+    power: [(pin: "VIN", min_v: 4.5, max_v: 36.0, current_a: 0.0)],
+    model: Lamp(
+        supply: "VIN",
+        control: Some("PWM"),
+        active_low: true,
+        lumens: 152.0,
+        color_temperature_k: 5700.0,
+        beam_deg: 115.0,
+        radius_m: 0.0015,
+        full_current_a: 0.166,
+    ),
+)

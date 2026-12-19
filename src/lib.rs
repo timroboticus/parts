@@ -12,6 +12,7 @@ macro_rules! files {
 
 files!(
     "bss138-level-shifter-4ch.ron",
+    "camera-module-3-wide.ron",
     "esp32-devkitc.ron",
     "gy-521-mpu6050.ron",
     "hc-sr04.ron",
@@ -24,6 +25,7 @@ files!(
     "samsung-25r-2s1p-pack.ron",
     "tb6612fng-carrier.ron",
     "vl53l0x-breakout.ron",
+    "xpg2-headlight-rcd24.ron",
 );
 
 pub const MATERIALS: &str = include_str!("../catalog/materials.ron");
