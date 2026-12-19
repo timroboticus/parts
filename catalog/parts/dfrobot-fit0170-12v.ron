@@ -1,0 +1,17 @@
+(
+    id: "dfrobot-fit0170-12v",
+    name: "120 W DC-DC converter, 12 V 10 A",
+    manufacturer: "DFRobot",
+    datasheet: "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2190/FIT0170_Web.pdf",
+    notes: "15-40 V in, 12 V 10 A out, 90 % efficient, 74 x 74 x 32 mm, 280 g. Dropout follows from the lowest input. Its own consumption without load is not published and left at 0.",
+    mass_kg: 0.280,
+    size_m: (0.074, 0.032, 0.074),
+    material: "aluminium-6061",
+    pins: {
+        "VIN": PowerIn,
+        "OUT": PowerOut(Regulated(from: "VIN", output_v: 12.0, dropout_v: 3.0, max_current_a: 10.0,
+            quiescent_a: 0.0, efficiency: Some(0.9))),
+    },
+    power: [(pin: "VIN", min_v: 15.0, max_v: 40.0, current_a: 0.0)],
+    model: Passive,
+)

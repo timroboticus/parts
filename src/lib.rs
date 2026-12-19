@@ -11,20 +11,30 @@ macro_rules! files {
 }
 
 files!(
+    "anker-a7516-usb-hub.ron",
+    "as5600-breakout.ron",
+    "b-g431b-esc1.ron",
+    "beelink-mini-s12-n95.ron",
     "bss138-level-shifter-4ch.ron",
     "camera-module-3-wide.ron",
+    "dfrobot-fit0170-12v.ron",
     "esp32-devkitc.ron",
     "gy-521-mpu6050.ron",
     "hc-sr04.ron",
+    "hiwonder-im10a.ron",
     "lm2596-buck-5v.ron",
+    "mad-5010-110kv.ron",
+    "mad-m6c12-150kv.ron",
     "pololu-ball-caster-3-4in-metal.ron",
     "pololu-d24v50f5.ron",
     "pololu-magnetic-encoder-12cpr.ron",
     "pololu-mmg-100-hp-6v.ron",
     "raspberry-pi-5.ron",
     "samsung-25r-2s1p-pack.ron",
+    "spektrum-6s-4000mah-30c.ron",
     "tb6612fng-carrier.ron",
     "vl53l0x-breakout.ron",
+    "waveshare-usb-can-a.ron",
     "xpg2-headlight-rcd24.ron",
 );
 

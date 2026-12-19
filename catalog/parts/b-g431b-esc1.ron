@@ -1,0 +1,26 @@
+(
+    id: "b-g431b-esc1",
+    name: "B-G431B-ESC1 motor controller",
+    manufacturer: "STMicroelectronics",
+    datasheet: "https://www.st.com/resource/en/user_manual/um2516-electronic-speed-controller-discovery-kit-for-drones-with-stm32g431cb-stmicroelectronics.pdf",
+    notes: "From UM2516: LiPo up to 6S, 40 A peak with forced cooling, 30 x 41 mm and 9.2 g with the ST-LINK part, CAN transceiver on board. ST gives no continuous current. Estimates: supply from 3S (10 V), 30 mA of its own consumption, 100 mA to spare at 3.3 V, height. Holding an angle is done by firmware that others wrote for it, not by ST's.",
+    mass_kg: 0.0092,
+    size_m: (0.041, 0.008, 0.030),
+    material: "fr4",
+    pins: {
+        "VIN": PowerIn,
+        "OUT": Motor,
+        "CAN": Can,
+        "3V3": PowerOut(Regulated(from: "VIN", output_v: 3.3, dropout_v: 2.0, max_current_a: 0.1,
+            quiescent_a: 0.0, efficiency: None)),
+        "I2C": I2c(address: None, level: Fixed(high_v: 3.3, max_in_v: 3.6, min_high_v: 2.0)),
+    },
+    power: [(pin: "VIN", min_v: 10.0, max_v: 25.2, current_a: 0.03)],
+    model: JointDrive(
+        motor_supply: "VIN",
+        motor: "OUT",
+        bus: "CAN",
+        encoder: "I2C",
+        peak_current_a: 40.0,
+    ),
+)

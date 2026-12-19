@@ -1,0 +1,28 @@
+(
+    id: "beelink-mini-s12-n95",
+    name: "Mini S12 PC with Intel N95",
+    manufacturer: "Beelink",
+    datasheet: "https://androidpctv.com/beelink-mini-s12-review",
+    notes: "Measured in that review: 8 W idle, 18 W at most, 71 C at full load; 295 g, 115 x 105 x 42 mm, 12 V 3 A adapter. Other reviews have 9-11 W idle and 20-25 W loaded. 62 GFLOPS is Linpack on the closely related N100 (LattePanda Mu, github.com/geerlingguy/top500-benchmark). Estimates: 11.4 to 12.6 V input, thermal resistance from 71 C at 18 W in 25 C air, heat capacity, throttling from 95 to 105 C at half speed, inference efficiency and overhead as measured on a Raspberry Pi 5. Its USB ports' supply of other devices and its time to boot are not modelled.",
+    mass_kg: 0.295,
+    size_m: (0.115, 0.042, 0.105),
+    material: "abs",
+    pins: { "12V": PowerIn, "USB1": Usb, "USB2": Usb, "USB3": Usb, "USB4": Usb },
+    power: [(pin: "12V", min_v: 11.4, max_v: 12.6, current_a: 0.67)],
+    model: Computer(
+        interface: [],
+        supply: "12V",
+        full_load_extra_a: 0.83,
+        gflops: 62.0,
+        inference_efficiency: 0.3,
+        overhead_s: 0.0005,
+        thermal: (
+            resistance_k_per_w: 2.6,
+            heat_capacity_j_per_k: 100.0,
+            throttle_start_c: 95.0,
+            throttle_full_c: 105.0,
+            throttled_speed: 0.5,
+            shutdown_c: 110.0,
+        ),
+    ),
+)

@@ -1,0 +1,12 @@
+(
+    id: "waveshare-usb-can-a",
+    name: "USB-CAN-A adapter",
+    manufacturer: "Waveshare",
+    datasheet: "https://www.waveshare.com/usb-can-a.htm",
+    notes: "One CAN bus at up to 1 Mbps, 8 g, powered over USB (which is not counted). Size is an estimate. The time that messages take on the bus is not modelled.",
+    mass_kg: 0.008,
+    size_m: (0.065, 0.012, 0.021),
+    material: "abs",
+    pins: { "USB": Usb, "CAN": Can },
+    model: CanAdapter(usb: "USB", can: "CAN"),
+)

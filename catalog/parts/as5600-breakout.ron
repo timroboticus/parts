@@ -1,0 +1,16 @@
+(
+    id: "as5600-breakout",
+    name: "AS5600 magnetic angle sensor breakout, 3.3 V",
+    manufacturer: "ams OSRAM (sensor), generic board",
+    datasheet: "https://www.infineon.com/assets/row/public/documents/24/49/infineon-as5600-datasheet-en.pdf",
+    notes: "12 bits per turn, 6.5 mA always on, input high from 0.7 x VDD, I2C address 0x36. The magnet sits on the motor's shaft. Non-linearity of the sensor is not modelled. Board size and mass are estimates.",
+    mass_kg: 0.002,
+    size_m: (0.023, 0.003, 0.023),
+    material: "fr4",
+    pins: {
+        "VCC": PowerIn,
+        "I2C": I2c(address: Some(0x36), level: Fixed(high_v: 3.3, max_in_v: 3.6, min_high_v: 2.31)),
+    },
+    power: [(pin: "VCC", min_v: 3.0, max_v: 3.6, current_a: 0.0065)],
+    model: Encoder(interface: ["I2C"], counts_per_motor_rev: 4096.0),
+)

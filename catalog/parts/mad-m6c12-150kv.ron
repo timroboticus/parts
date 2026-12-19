@@ -1,0 +1,18 @@
+(
+    id: "mad-m6c12-150kv",
+    name: "M6C12 EEE brushless motor, 150 KV",
+    manufacturer: "MAD Components",
+    datasheet: "https://openelab.io/products/mad-m6c12-eee-kv150-motor",
+    notes: "Retailer listings: 150 KV, 90 mOhm, 0.67 A without load at 20 V, 257 g, 72 x 33.4 mm. Torque constant derived from KV (1.5 / sqrt(3) / KV in SI units, sinusoidal currents). The listed resistance is taken to be between two wires, so a phase has half of it (assumption). Rotor inertia is not published: from the 0.007 kg m2 that Berkeley Humanoid Lite's training assumes behind its 15:1 gears. The weight of the shell suggests up to twice that.",
+    mass_kg: 0.257,
+    size_m: (0.072, 0.0334, 0.072),
+    material: "steel",
+    pins: { "M": Motor },
+    model: BrushlessMotor(
+        torque_constant_nm_per_a: 0.0551,
+        kv_rpm_per_v: 150.0,
+        phase_resistance_ohm: 0.045,
+        no_load: (20.0, 0.67),
+        rotor_inertia_kg_m2: 3.1e-5,
+    ),
+)

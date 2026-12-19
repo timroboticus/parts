@@ -1,0 +1,23 @@
+(
+    id: "spektrum-6s-4000mah-30c",
+    name: "Smart LiPo 22.2 V 4000 mAh 6S 30C",
+    manufacturer: "Spektrum",
+    datasheet: "https://horizonhobby.com/product/22.2v-4000mah-6s-30c-smart-lipo-battery-ic5/SPMX40006S30.html",
+    notes: "4000 mAh, 30C (120 A), 540 g, 140 x 43 x 43 mm. Estimates: 3 mOhm per cell, 3.2 V cutoff and a typical LiPo voltage curve.",
+    mass_kg: 0.540,
+    size_m: (0.043, 0.043, 0.140),
+    material: "abs",
+    pins: { "+": PowerOut(Battery) },
+    model: Battery(
+        series: 6,
+        parallel: 1,
+        cell_capacity_ah: 4.0,
+        cell_internal_resistance_ohm: 0.003,
+        cell_cutoff_v: 3.2,
+        max_discharge_a: 120.0,
+        cell_ocv_curve: [
+            (0.0, 3.27), (0.05, 3.61), (0.1, 3.69), (0.2, 3.73), (0.3, 3.77), (0.4, 3.79),
+            (0.5, 3.82), (0.6, 3.87), (0.7, 3.95), (0.8, 4.02), (0.9, 4.11), (1.0, 4.2),
+        ],
+    ),
+)

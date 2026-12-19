@@ -1,0 +1,12 @@
+(
+    id: "anker-a7516-usb-hub",
+    name: "Ultra Slim 4-port USB 3.0 hub",
+    manufacturer: "Anker",
+    datasheet: "https://www.anker.com/au/products/a7516",
+    notes: "4 ports, powered over USB (which is not counted), 20 g with the short cable, 10 mm thick. Length and width are estimates.",
+    mass_kg: 0.020,
+    size_m: (0.107, 0.010, 0.030),
+    material: "abs",
+    pins: { "PLUG": Usb, "USB1": Usb, "USB2": Usb, "USB3": Usb, "USB4": Usb },
+    model: UsbHub(upstream: "PLUG"),
+)

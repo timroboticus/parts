@@ -1,0 +1,18 @@
+(
+    id: "mad-5010-110kv",
+    name: "5010 EEE V2.0 brushless motor, 110 KV",
+    manufacturer: "MAD Components",
+    datasheet: "https://mad-motor.com/products/mad-components-5010-eee",
+    notes: "Weight 162 g and 56 x 32.7 mm from the maker. Torque constant derived from KV (1.5 / sqrt(3) / KV in SI units, sinusoidal currents). Estimates, because the 110 KV winding's values are not published: resistance from the 200 KV version's 106 mOhm times (200/110)^2, between two wires, so half of that per phase; current without load from the 200 KV version's 0.69 A at 20 V, with losses that grow with the square of speed. Rotor inertia from the 0.002 kg m2 that Berkeley Humanoid Lite's training assumes behind its 15:1 gears.",
+    mass_kg: 0.162,
+    size_m: (0.056, 0.0327, 0.056),
+    material: "steel",
+    pins: { "M": Motor },
+    model: BrushlessMotor(
+        torque_constant_nm_per_a: 0.0752,
+        kv_rpm_per_v: 110.0,
+        phase_resistance_ohm: 0.175,
+        no_load: (20.0, 0.21),
+        rotor_inertia_kg_m2: 8.9e-6,
+    ),
+)

@@ -22,6 +22,16 @@ behaviour (`Model`) and checks how parts are wired.
 | `hc-sr04` | RangeSensor | Ultrasonic, 4 m, 15°, **5 V ECHO** |
 | `bss138-level-shifter-4ch` | LevelShifter | LV ↔ HV, 4 channels |
 | `gy-521-mpu6050` | Imu | ±2 g / ±250 dps, I2C 0x68 |
+| `hiwonder-im10a` | Imu | ±16 g / ±2000 dps, works out its tilt, USB |
+| `mad-m6c12-150kv` | BrushlessMotor | 72 mm outrunner, 257 g |
+| `mad-5010-110kv` | BrushlessMotor | 56 mm outrunner, 162 g, **winding values estimated** |
+| `b-g431b-esc1` | JointDrive | 3S–6S, 40 A peak, CAN; needs open-source firmware for holding angles |
+| `as5600-breakout` | Encoder | 4096 counts per turn, I2C 0x36 |
+| `waveshare-usb-can-a` | CanAdapter | One bus, up to 1 Mbps |
+| `anker-a7516-usb-hub` | UsbHub | 4 ports |
+| `beelink-mini-s12-n95` | Computer | 12 V mini PC; 8 W idle, 18 W busy, 4 USB ports |
+| `spektrum-6s-4000mah-30c` | Battery | 22.2 V nominal, 25.2 V full, 120 A |
+| `dfrobot-fit0170-12v` | Passive (regulator) | 15–40 V → 12 V, 10 A, 90% efficient |
 | `pololu-ball-caster-3-4in-metal` | BallCaster | 3/4" steel ball, 20.8 mm tall (+4.8 mm spacers) |
 
 Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4,
@@ -45,7 +55,7 @@ parts = { git = "https://github.com/timroboticus/parts", tag = "v0.7.0" }
    uncertain in `notes`, saying so.
 3. Pins: power inputs, power outputs (onboard regulators are `PowerOut(Regulated(..))`), signals
    with their logic level (`Fixed` volts or `Rail("VCC")` when they follow a supply pin), I2C with
-   its address, motor terminals.
+   its address, CAN, USB, motor terminals.
 4. `power`: each supply pin's allowed range and typical current.
 5. `model`: one of the engine's models. If no model fits, the engine needs a new one first.
 6. Add the file to the `files!` list in `src/lib.rs`; `task check` verifies it.
