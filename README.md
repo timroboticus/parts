@@ -28,6 +28,10 @@ behaviour (`Model`) and checks how parts are wired.
 | `mad-5010-110kv` | BrushlessMotor | 56 mm outrunner, 162 g, **winding values estimated** |
 | `b-g431b-esc1` | JointDrive | 3S–6S, 40 A peak, CAN; needs open-source firmware for holding angles |
 | `as5600-breakout` | Encoder | 4096 counts per turn, I2C 0x36 |
+| `dynamixel-xm430-w350-t` | Servo | 4.1 N·m stall at 12 V, 353.5:1 metal gears, 82 g; its shaft takes 40 N sideways |
+| `robotis-u2d2` | ServoAdapter | USB to servo bus, no power |
+| `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
+| `robotis-fr12-h101` | Passive (frame) | Holds an X430 servo on both sides, **mass estimated** |
 | `waveshare-usb-can-a` | CanAdapter | One bus, up to 1 Mbps |
 | `anker-a7516-usb-hub` | UsbHub | 4 ports |
 | `beelink-mini-s12-n95` | Computer | 12 V mini PC; 8 W idle, 18 W busy, 4 USB ports |
@@ -56,7 +60,7 @@ parts = { git = "https://github.com/timroboticus/parts", tag = "v0.7.0" }
    uncertain in `notes`, saying so.
 3. Pins: power inputs, power outputs (onboard regulators are `PowerOut(Regulated(..))`), signals
    with their logic level (`Fixed` volts or `Rail("VCC")` when they follow a supply pin), I2C with
-   its address, CAN, USB, motor terminals.
+   its address, CAN, servo bus, USB, motor terminals.
 4. `power`: each supply pin's allowed range and typical current.
 5. `model`: one of the engine's models. If no model fits, the engine needs a new one first.
 6. Add the file to the `files!` list in `src/lib.rs`; `task check` verifies it.

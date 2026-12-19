@@ -1,0 +1,12 @@
+(
+    id: "nsk-6806zz",
+    name: "6806ZZ deep groove ball bearing, 30 x 42 x 7 mm",
+    manufacturer: "NSK",
+    datasheet: "https://www.nsk.com/engineering/6806zzcmp5-apn.html",
+    notes: "24 g. Carries 3650 N at rest (C0r) and 5200 N turning (Cr), radially.",
+    mass_kg: 0.024,
+    size_m: (0.042, 0.007, 0.042),
+    material: "steel",
+    pins: {},
+    model: Passive,
+)

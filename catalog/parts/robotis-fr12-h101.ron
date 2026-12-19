@@ -1,0 +1,12 @@
+(
+    id: "robotis-fr12-h101",
+    name: "FR12-H101 hinge frame with idler, for X430 servos",
+    manufacturer: "ROBOTIS",
+    datasheet: "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/",
+    notes: "Holds on to the servo's horn on one side and to an idler on the other. Aluminium. Its mass (12 g) and size are estimates.",
+    mass_kg: 0.012,
+    size_m: (0.046, 0.024, 0.032),
+    material: "aluminium-6061",
+    pins: {},
+    model: Passive,
+)

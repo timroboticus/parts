@@ -1,0 +1,12 @@
+(
+    id: "robotis-u2d2",
+    name: "U2D2 USB adapter for DYNAMIXEL servos",
+    manufacturer: "ROBOTIS",
+    datasheet: "https://emanual.robotis.com/docs/en/parts/interface/u2d2/",
+    notes: "9 g, 48 x 18 x 14.9 mm. Carries data only: servos need a supply of their own. Its own USB power is not counted.",
+    mass_kg: 0.009,
+    size_m: (0.048, 0.0149, 0.018),
+    material: "abs",
+    pins: { "USB": Usb, "BUS": ServoBus },
+    model: ServoAdapter(usb: "USB", bus: "BUS"),
+)
