@@ -1,0 +1,12 @@
+(
+    id: "waveshare-bus-servo-adapter-a",
+    name: "Bus Servo Adapter (A), USB-C",
+    manufacturer: "Waveshare",
+    datasheet: "https://www.waveshare.com/bus-servo-adapter-a.htm",
+    notes: "42 x 33 mm, for 9 to 12.6 V on its 5.5 x 2.1 mm jack or screw terminal, which it passes on to the servos. Here the servos are wired to the supply directly, so wire nothing above 12.6 V to them. 16 g is the shop's weight and may include packing. Estimate: 12 mm high. Not published: its largest current and what it draws itself, which is not counted.",
+    mass_kg: 0.016,
+    size_m: (0.042, 0.012, 0.033),
+    material: "fr4",
+    pins: { "USB": Usb, "BUS": ServoBus },
+    model: ServoAdapter(usb: "USB", bus: "BUS"),
+)

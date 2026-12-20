@@ -30,6 +30,8 @@ behaviour (`Model`) and checks how parts are wired.
 | `as5600-breakout` | Encoder | 4096 counts per turn, I2C 0x36 |
 | `dynamixel-xm430-w350-t` | Servo | 4.1 N·m stall at 12 V, 353.5:1 metal gears, 82 g; its shaft takes 40 N sideways |
 | `robotis-u2d2` | ServoAdapter | USB to servo bus, no power |
+| `feetech-sts3215-12v` | Servo | 2.94 N·m stall at 12 V, 45 rpm, 1:345, 55 g, for the SO-101 arm |
+| `waveshare-bus-servo-adapter-a` | ServoAdapter | USB-C to servo bus, for 9 to 12.6 V, **height estimated** |
 | `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
 | `robotis-fr12-h101` | Passive (frame) | Holds an X430 servo on both sides, **mass estimated** |
 | `waveshare-usb-can-a` | CanAdapter | One bus, up to 1 Mbps |
