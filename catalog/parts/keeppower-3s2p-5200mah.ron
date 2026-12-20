@@ -3,7 +3,7 @@
     name: "3S2P Li-ion pack, 11.1 V 5200 mAh, with protection",
     manufacturer: "Keeppower",
     datasheet: "https://keeppower.com/?p=11724",
-    notes: "From the maker's page: six 18650 cells, 10.8/11.1 V, 5200 mAh, at most 37 x 56 x 70 mm, about 270 g, protected against over charge, over discharge, over current and short circuit. The cells and limits aren't named there. Estimates: 5 A at most, as the 12 V 5 A battery in LeKiwi's parts list, 60 mOhm per cell with its share of the protection, 3.0 V cutoff, and a typical NMC curve.",
+    notes: "From the maker's page: six 18650 cells, 10.8/11.1 V, 5200 mAh, at most 37 x 56 x 70 mm, about 270 g, protected against over charge, over discharge, over current and short circuit. The cells and limits aren't named there. Estimates: 5 A at most, or 2.5 A per cell, as the 12 V 5 A battery in LeKiwi's parts list, 60 mOhm per cell with its share of the protection, 3.0 V cutoff, and a typical NMC curve.",
     mass_kg: 0.27,
     size_m: (0.070, 0.037, 0.056),
     material: "abs",
@@ -14,7 +14,7 @@
         cell_capacity_ah: 2.6,
         cell_internal_resistance_ohm: 0.06,
         cell_cutoff_v: 3.0,
-        max_discharge_a: 5.0,
+        max_discharge_a: 2.5,
         cell_ocv_curve: [
             (0.0, 3.0), (0.05, 3.3), (0.1, 3.45), (0.2, 3.55), (0.3, 3.62), (0.4, 3.68),
             (0.5, 3.74), (0.6, 3.82), (0.7, 3.9), (0.8, 3.98), (0.9, 4.07), (1.0, 4.2),
