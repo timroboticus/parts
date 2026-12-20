@@ -1,6 +1,5 @@
-// Friction is per material; the engine averages the two surfaces in contact.
-// That approximates pair coefficients (e.g. rubber 0.9 + concrete 0.7 -> 0.8, within the
-// published 0.6-0.85 for dry rubber on concrete).
+// Friction is per material; of two surfaces in contact the higher one counts, so rubber (0.9) grips
+// every floor here the same. Published for dry rubber on concrete is 0.6-0.85.
 [
     (id: "rubber", density_kg_m3: 1100.0, friction: 0.9, restitution: 0.5,
      source: "https://engineeringtoolbox.com/friction-coefficients-d_778.html"),

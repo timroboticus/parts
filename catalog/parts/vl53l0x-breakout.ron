@@ -20,5 +20,6 @@
         rate_hz: 30.0,
         noise_fraction: 0.03,
         resolution_m: 0.001,
+        optical: true,
     ),
 )

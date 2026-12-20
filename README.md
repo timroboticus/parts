@@ -19,7 +19,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `tb6612fng-carrier` | MotorDriver | 2 channels, VM ≤ 13.5 V, 1.2 A (3.2 A peak) |
 | `pololu-mmg-100-hp-6v` | DcMotor | 310 rpm, 0.167 N·m stall at 6 V, 100.37:1 |
 | `pololu-magnetic-encoder-12cpr` | Encoder | 12 counts per motor revolution |
-| `vl53l0x-breakout` | RangeSensor | ToF, 2 m, 25°, I2C 0x29 at VIN level |
+| `vl53l0x-breakout` | RangeSensor | ToF, 2 m, 25°, I2C 0x29 at VIN level; reaches less far in dust |
 | `hc-sr04` | RangeSensor | Ultrasonic, 4 m, 15°, **5 V ECHO** |
 | `bss138-level-shifter-4ch` | LevelShifter | LV ↔ HV, 4 channels |
 | `gy-521-mpu6050` | Imu | ±2 g / ±250 dps, I2C 0x68 |
