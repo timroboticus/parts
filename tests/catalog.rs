@@ -51,6 +51,10 @@ fn parts_are_sane() {
                 assert!(part.pins.contains_key(from), "{id}: regulator input {from}");
             }
         }
+        let limits = &part.limits;
+        if let (Some(long), Some(once)) = (limits.max_c, limits.fails_c) {
+            assert!(long < once, "{id}: temperatures");
+        }
         match &part.model {
             Model::RangeSensor {
                 interface,
@@ -79,5 +83,17 @@ fn parts_are_sane() {
             ),
             _ => {}
         }
+    }
+}
+
+#[test]
+fn materials_know_heat_and_strength() {
+    for (id, material) in &parts::catalog().materials {
+        let heat = material.heat.unwrap_or_else(|| panic!("{id}: heat"));
+        let strength = material
+            .strength
+            .unwrap_or_else(|| panic!("{id}: strength"));
+        assert!(heat.softens_c > 23.0, "{id}: softening");
+        assert!((0.0..1.0).contains(&strength.endurance), "{id}: endurance");
     }
 }

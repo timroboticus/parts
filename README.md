@@ -47,6 +47,10 @@ behaviour (`Model`) and checks how parts are wired.
 | `vex-omni-wheel-4in` | OmniWheel | 101.6 mm, 2 × 6 rollers, **mass estimated** |
 | `pololu-ball-caster-3-4in-metal` | BallCaster | 3/4" steel ball, 20.8 mm tall (+4.8 mm spacers) |
 
+Every material has `heat` and `strength`, and parts have `limits` where their maker publishes them. Where a file says nothing,
+the engine's estimates for that kind of part count (see "Heat and damage" in its README). `source` and `notes` say which numbers are
+estimates.
+
 Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4,
 satin vinyl flooring (with reflections, for cameras).
 
