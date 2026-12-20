@@ -12,6 +12,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `lm2596-buck-5v` | Passive (regulator) | 4.5–40 V → 5 V, 2 A, ~80% efficient |
 | `pololu-d24v50f5` | Passive (regulator) | 6–38 V → 5 V, 5 A, ~90% efficient |
 | `raspberry-pi-5` | Computer | With Active Cooler; 2.8 W idle, 9.7 W busy, throttles from 80 °C, one camera port, 4 USB ports |
+| `raspberry-pi-zero-2-w` | Computer | 65 x 30 mm, 0.5 W idle, 2.5 W busy, one USB port, I2C and two GPIO pins listed |
 | `arducam-b0454-wide-usb` | Camera | 95° × 76°, USB, **colour calibration and mass estimated** |
 | `camera-module-3-wide` | Camera | 102° wide, IMX708, calibrated from libcamera's tuning file |
 | `realsense-d435i` | Camera | depth 87° × 58°, 0.3 to 3 m, and colour, USB; **colour calibration estimated** |
@@ -32,6 +33,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `dynamixel-xm430-w350-t` | Servo | 4.1 N·m stall at 12 V, 353.5:1 metal gears, 82 g; its shaft takes 40 N sideways |
 | `robotis-u2d2` | ServoAdapter | USB to servo bus, no power |
 | `feetech-sts3215-12v` | Servo | 2.94 N·m stall at 12 V, 45 rpm, 1:345, 55 g, for the SO-101 arm, and in its wheel mode for LeKiwi's wheels |
+| `feetech-sts3215-7v4` | Servo | 1.91 N·m stall at 7.4 V, 52 rpm, 1:345, 55 g, for the Open Duck Mini |
 | `waveshare-bus-servo-adapter-a` | ServoAdapter | USB-C to servo bus, for 9 to 12.6 V, **height estimated** |
 | `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
 | `robotis-fr12-h101` | Passive (frame) | Holds an X430 servo on both sides, **mass estimated** |

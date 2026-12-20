@@ -1,0 +1,23 @@
+(
+    id: "molicel-p30b-2s1p",
+    name: "Two INR-18650-P30B cells in a holder, with a 2S protection board",
+    manufacturer: "Molicel",
+    datasheet: "https://fsaeonline.com/content/INR-18650-P30B-80111.pdf",
+    notes: "Cell, from the datasheet: 3000 mAh, 3.6 V, up to 4.2 V, 30 A, 17 mOhm (DC, at 50 %), at most 18.6 x 65.2 mm and 47 g. Estimates: 18 g for the holder and the protection board, 45 mOhm per cell with the holder's springs, the board and half the wiring, 3.0 V cutoff, 10 A for the protection board, for which no data was found, and a typical NMC curve.",
+    mass_kg: 0.112,
+    size_m: (0.041, 0.076, 0.020),
+    material: "abs",
+    pins: { "+": PowerOut(Battery) },
+    model: Battery(
+        series: 2,
+        parallel: 1,
+        cell_capacity_ah: 3.0,
+        cell_internal_resistance_ohm: 0.045,
+        cell_cutoff_v: 3.0,
+        max_discharge_a: 10.0,
+        cell_ocv_curve: [
+            (0.0, 3.0), (0.05, 3.3), (0.1, 3.45), (0.2, 3.55), (0.3, 3.62), (0.4, 3.68),
+            (0.5, 3.74), (0.6, 3.82), (0.7, 3.9), (0.8, 3.98), (0.9, 4.07), (1.0, 4.2),
+        ],
+    ),
+)

@@ -61,7 +61,9 @@ fn parts_are_sane() {
                 assert!(interface.iter().all(|p| part.pins.contains_key(p)), "{id}");
                 assert!(min_range_m < max_range_m, "{id}: range");
             }
-            Model::Imu { interface, .. } | Model::Encoder { interface, .. } => {
+            Model::Imu { interface, .. }
+            | Model::Switch { interface, .. }
+            | Model::Encoder { interface, .. } => {
                 assert!(interface.iter().all(|p| part.pins.contains_key(p)), "{id}");
             }
             Model::DcMotor {

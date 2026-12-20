@@ -1,0 +1,12 @@
+(
+    id: "omron-ss-10",
+    name: "SS-10 micro switch, pin plunger",
+    manufacturer: "Omron",
+    datasheet: "https://omronfs.omron.com/en_US/ecb/products/pdf/en-ss.pdf",
+    notes: "From the datasheet: 1.6 g, 19.8 x 10.2 x 6.4 mm, closes at 1.47 N at most and opens again at 0.25 N at least; both limits are used. It connects a pin of a computer to ground, and that pin's own pull-up makes the 3.3 V, which is why its output has a fixed level.",
+    mass_kg: 0.0016,
+    size_m: (0.0198, 0.0102, 0.0064),
+    material: "abs",
+    pins: { "NO": Signal(dir: Out, level: Fixed(high_v: 3.3, max_in_v: 3.6, min_high_v: 2.0)) },
+    model: Switch(interface: ["NO"], operating_force_n: 1.47, releasing_force_n: 0.25),
+)

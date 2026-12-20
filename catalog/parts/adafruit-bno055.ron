@@ -1,0 +1,21 @@
+(
+    id: "adafruit-bno055",
+    name: "BNO055 9-axis IMU breakout",
+    manufacturer: "Adafruit",
+    datasheet: "https://cdn-shop.adafruit.com/datasheets/BST_BNO055_DS000_12.pdf",
+    notes: "Board: 20 x 27 x 4 mm, 3 g, address 0x28 (adafruit.com/product/2472). Chip, from Bosch's datasheet: works out its own attitude 100 times per second, 12.3 mA, gyro up to 2000 degrees/s with 0.014 degrees/s per root Hz, accelerometer with 150 micro-g per root Hz and 4 g in that mode. The datasheet gives no error for its tilt: 1 degree is an estimate. Not modelled: the gyro's offset of 1 to 3 degrees/s, which it calibrates away, and sudden wrong readings, which the Open Duck Mini's software filters.",
+    mass_kg: 0.003,
+    size_m: (0.020, 0.004, 0.027),
+    material: "fr4",
+    pins: { "VIN": PowerIn, "I2C": I2c(address: Some(0x28), level: Rail("VIN")) },
+    power: [(pin: "VIN", min_v: 3.0, max_v: 5.5, current_a: 0.0123)],
+    model: Imu(
+        interface: ["I2C"],
+        rate_hz: 100.0,
+        accel_range_g: 4.0,
+        gyro_range_dps: 2000.0,
+        accel_noise_g_per_sqrt_hz: 0.00015,
+        gyro_noise_dps_per_sqrt_hz: 0.014,
+        tilt_error_deg: Some(1.0),
+    ),
+)

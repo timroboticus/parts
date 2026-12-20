@@ -11,6 +11,7 @@ macro_rules! files {
 }
 
 files!(
+    "adafruit-bno055.ron",
     "anker-a7516-usb-hub.ron",
     "arducam-b0454-wide-usb.ron",
     "as5600-breakout.ron",
@@ -22,6 +23,7 @@ files!(
     "dynamixel-xm430-w350-t.ron",
     "esp32-devkitc.ron",
     "feetech-sts3215-12v.ron",
+    "feetech-sts3215-7v4.ron",
     "gy-521-mpu6050.ron",
     "hc-sr04.ron",
     "hiwonder-im10a.ron",
@@ -30,12 +32,15 @@ files!(
     "mad-5010-110kv.ron",
     "mad-m6c12-150kv.ron",
     "meanwell-gst60a12-p1j.ron",
+    "molicel-p30b-2s1p.ron",
     "nsk-6806zz.ron",
+    "omron-ss-10.ron",
     "pololu-ball-caster-3-4in-metal.ron",
     "pololu-d24v50f5.ron",
     "pololu-magnetic-encoder-12cpr.ron",
     "pololu-mmg-100-hp-6v.ron",
     "raspberry-pi-5.ron",
+    "raspberry-pi-zero-2-w.ron",
     "realsense-d435i.ron",
     "robotis-fr12-h101.ron",
     "robotis-u2d2.ron",
