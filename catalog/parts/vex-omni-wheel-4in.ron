@@ -1,0 +1,20 @@
+(
+    id: "vex-omni-wheel-4in",
+    name: "4 inch omni wheel, two plates of six rollers",
+    manufacturer: "VEX Robotics",
+    datasheet: "https://www.vexrobotics.com/omni-wheels.html",
+    notes: "The wheel in the parts list of LeKiwi (github.com/SIGRobotics-UIUC/LeKiwi at efa608d, BOM.md). The maker's page refused us, so all sizes are measured from its CAD model there (URDF/meshes, Apache-2.0): 12 rollers of 28.8 mm, 19.8 mm thick in the middle, on two plates 19 mm apart, 101.6 mm over the rollers. Estimates: 190 g and 8 g per roller, from the volume of that model (172 cm3, of which 7.7 in each roller) at 1.1 g/cm3, and the friction of the rollers, for which rubber stands in. Friction in the rollers' bearings is not modelled.",
+    mass_kg: 0.19,
+    size_m: (0.1016, 0.0388, 0.1016),
+    material: "abs", // really nylon, an estimate, which the catalogue lacks
+    model: OmniWheel(
+        diameter_m: 0.1016,
+        plates: 2,
+        plate_spacing_m: 0.01904,
+        rollers_per_plate: 6,
+        roller_length_m: 0.02876,
+        roller_diameter_m: 0.01978,
+        roller_mass_kg: 0.008,
+        roller_material: "rubber",
+    ),
+)

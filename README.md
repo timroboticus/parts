@@ -11,7 +11,8 @@ behaviour (`Model`) and checks how parts are wired.
 | `samsung-25r-2s1p-pack` | Battery | 2× INR18650-25R, 7.2 V nominal, 8.4 V full |
 | `lm2596-buck-5v` | Passive (regulator) | 4.5–40 V → 5 V, 2 A, ~80% efficient |
 | `pololu-d24v50f5` | Passive (regulator) | 6–38 V → 5 V, 5 A, ~90% efficient |
-| `raspberry-pi-5` | Computer | With Active Cooler; 2.8 W idle, 9.7 W busy, throttles from 80 °C, one camera port |
+| `raspberry-pi-5` | Computer | With Active Cooler; 2.8 W idle, 9.7 W busy, throttles from 80 °C, one camera port, 4 USB ports |
+| `arducam-b0454-wide-usb` | Camera | 95° × 76°, USB, **colour calibration and mass estimated** |
 | `camera-module-3-wide` | Camera | 102° wide, IMX708, calibrated from libcamera's tuning file |
 | `realsense-d435i` | Camera | depth 87° × 58°, 0.3 to 3 m, and colour, USB; **colour calibration estimated** |
 | `xpg2-headlight-rcd24` | Lamp | 152 lm white LED with driver, lit while its input is **low** |
@@ -30,7 +31,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `as5600-breakout` | Encoder | 4096 counts per turn, I2C 0x36 |
 | `dynamixel-xm430-w350-t` | Servo | 4.1 N·m stall at 12 V, 353.5:1 metal gears, 82 g; its shaft takes 40 N sideways |
 | `robotis-u2d2` | ServoAdapter | USB to servo bus, no power |
-| `feetech-sts3215-12v` | Servo | 2.94 N·m stall at 12 V, 45 rpm, 1:345, 55 g, for the SO-101 arm |
+| `feetech-sts3215-12v` | Servo | 2.94 N·m stall at 12 V, 45 rpm, 1:345, 55 g, for the SO-101 arm, and in its wheel mode for LeKiwi's wheels |
 | `waveshare-bus-servo-adapter-a` | ServoAdapter | USB-C to servo bus, for 9 to 12.6 V, **height estimated** |
 | `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
 | `robotis-fr12-h101` | Passive (frame) | Holds an X430 servo on both sides, **mass estimated** |
@@ -38,7 +39,9 @@ behaviour (`Model`) and checks how parts are wired.
 | `anker-a7516-usb-hub` | UsbHub | 4 ports |
 | `beelink-mini-s12-n95` | Computer | 12 V mini PC; 8 W idle, 18 W busy, 4 USB ports |
 | `spektrum-6s-4000mah-30c` | Battery | 22.2 V nominal, 25.2 V full, 120 A |
+| `keeppower-3s2p-5200mah` | Battery | 11.1 V nominal, 12.6 V full, **5 A and resistance estimated** |
 | `dfrobot-fit0170-12v` | Passive (regulator) | 15–40 V → 12 V, 10 A, 90% efficient |
+| `vex-omni-wheel-4in` | OmniWheel | 101.6 mm, 2 × 6 rollers, **mass estimated** |
 | `pololu-ball-caster-3-4in-metal` | BallCaster | 3/4" steel ball, 20.8 mm tall (+4.8 mm spacers) |
 
 Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4,
