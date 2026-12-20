@@ -61,7 +61,7 @@ satin vinyl flooring (with reflections, for cameras).
 
 ```toml
 [dependencies]
-parts = { git = "https://github.com/timroboticus/parts", tag = "v0.9.0" }
+parts = { git = "https://github.com/timroboticus/parts", tag = "v0.10.0" }
 ```
 
 ## Adding a part (here or in your own catalog)
