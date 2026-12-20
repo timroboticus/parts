@@ -20,6 +20,7 @@ files!(
     "dfrobot-fit0170-12v.ron",
     "dynamixel-xm430-w350-t.ron",
     "esp32-devkitc.ron",
+    "feetech-sts3215-12v.ron",
     "gy-521-mpu6050.ron",
     "hc-sr04.ron",
     "hiwonder-im10a.ron",
@@ -39,6 +40,7 @@ files!(
     "spektrum-6s-4000mah-30c.ron",
     "tb6612fng-carrier.ron",
     "vl53l0x-breakout.ron",
+    "waveshare-bus-servo-adapter-a.ron",
     "waveshare-usb-can-a.ron",
     "xpg2-headlight-rcd24.ron",
 );
