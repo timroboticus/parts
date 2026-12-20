@@ -7,6 +7,8 @@
      source: "typical ABS density 1.04-1.06 g/cm3"),
     (id: "pla", density_kg_m3: 1240.0, friction: 0.4, restitution: 0.3,
      source: "typical PLA density 1.24 g/cm3"),
+    (id: "tpu", density_kg_m3: 1210.0, friction: 0.6, restitution: 0.3,
+     source: "typical TPU 95A density 1.21 g/cm3; friction as in the model of the Open Duck Mini, whose soles are made of it"),
     (id: "aluminium-6061", density_kg_m3: 2700.0, friction: 0.5, restitution: 0.3,
      source: "6061-T6 density 2.70 g/cm3"),
     (id: "steel", density_kg_m3: 7850.0, friction: 0.6, restitution: 0.4,
