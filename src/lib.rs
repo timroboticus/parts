@@ -12,6 +12,7 @@ macro_rules! files {
 
 files!(
     "anker-a7516-usb-hub.ron",
+    "arducam-b0454-wide-usb.ron",
     "as5600-breakout.ron",
     "b-g431b-esc1.ron",
     "beelink-mini-s12-n95.ron",
@@ -24,6 +25,7 @@ files!(
     "gy-521-mpu6050.ron",
     "hc-sr04.ron",
     "hiwonder-im10a.ron",
+    "keeppower-3s2p-5200mah.ron",
     "lm2596-buck-5v.ron",
     "mad-5010-110kv.ron",
     "mad-m6c12-150kv.ron",
@@ -40,6 +42,7 @@ files!(
     "samsung-25r-2s1p-pack.ron",
     "spektrum-6s-4000mah-30c.ron",
     "tb6612fng-carrier.ron",
+    "vex-omni-wheel-4in.ron",
     "vl53l0x-breakout.ron",
     "waveshare-bus-servo-adapter-a.ron",
     "waveshare-usb-can-a.ron",
