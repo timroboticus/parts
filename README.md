@@ -38,6 +38,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `anker-a7516-usb-hub` | UsbHub | 4 ports |
 | `beelink-mini-s12-n95` | Computer | 12 V mini PC; 8 W idle, 18 W busy, 4 USB ports |
 | `spektrum-6s-4000mah-30c` | Battery | 22.2 V nominal, 25.2 V full, 120 A |
+| `meanwell-gst60a12-p1j` | Passive (wall adapter) | Mains → 12 V, 5 A, 5.5 x 2.1 mm plug |
 | `dfrobot-fit0170-12v` | Passive (regulator) | 15–40 V → 12 V, 10 A, 90% efficient |
 | `pololu-ball-caster-3-4in-metal` | BallCaster | 3/4" steel ball, 20.8 mm tall (+4.8 mm spacers) |
 

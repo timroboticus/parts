@@ -27,6 +27,7 @@ files!(
     "lm2596-buck-5v.ron",
     "mad-5010-110kv.ron",
     "mad-m6c12-150kv.ron",
+    "meanwell-gst60a12-p1j.ron",
     "nsk-6806zz.ron",
     "pololu-ball-caster-3-4in-metal.ron",
     "pololu-d24v50f5.ron",
