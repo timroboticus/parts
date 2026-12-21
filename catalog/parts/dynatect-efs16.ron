@@ -1,0 +1,12 @@
+(
+    id: "dynatect-efs16",
+    name: "Slip-Ease EFS16 friction slip clutch, factory-set torque, 8 mm bore",
+    manufacturer: "Dynatect (Polyclutch)",
+    datasheet: "https://dynatect.com/product/slip-ease-slip-clutches/",
+    notes: "Size 16, fixed torque set by the factory to the order (T=), up to 16 lb-in (1.8 N·m), 9 W of slipping at 50 rpm continuous. 1.00 in across and 1.19 in long, bore 1/4 in or 8 mm. Polyclutch gives 20 to 30 million turns of slipping at rated heat. The maker gives no mass: 47 g estimated from its size (steel and bronze, 40 % filled).",
+    mass_kg: 0.047,
+    size_m: (0.0254, 0.030, 0.0254),
+    material: "steel",
+    pins: {},
+    model: Passive,
+)

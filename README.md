@@ -40,6 +40,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
 | `skf-623-2z` | Passive (bearing) | 3 x 10 x 4 mm, 180 N at rest, **mass estimated** |
 | `skf-626-2z` | Passive (bearing) | 6 x 19 x 6 mm, 950 N at rest, 8.8 g |
+| `dynatect-efs16` | Passive (slip clutch) | Up to 1.8 N·m, set by the factory, 25.4 x 30 mm, 8 mm bore, **mass estimated** |
 | `robotis-fr12-h101` | Passive (frame) | Holds an X430 servo on both sides, **mass estimated** |
 | `waveshare-usb-can-a` | CanAdapter | One bus, up to 1 Mbps |
 | `anker-a7516-usb-hub` | UsbHub | 4 ports |
@@ -55,7 +56,7 @@ Every material has `heat` and `strength`, and parts have `limits` where their ma
 the engine's estimates for that kind of part count (see "Heat and damage" in its README). `source` and `notes` say which numbers are
 estimates.
 
-Materials (`catalog/materials.ron`): rubber, rubber for finger pads (friction 0.5 against household things), ABS, PLA, TPU, aluminium 6061, steel, plywood, concrete, FR-4, nylon 66 (cable ties), PVC (the
+Materials (`catalog/materials.ron`): rubber, rubber for finger pads (friction 0.5 against household things), ABS, PLA, TPU, aluminium 6061 and 7075, steel, plywood, concrete, FR-4, nylon 66 (cable ties), PVC (the
 insulation of cables), satin vinyl flooring (with reflections, for cameras).
 
 ## Public API

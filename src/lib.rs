@@ -21,6 +21,7 @@ files!(
     "camera-module-3-wide.ron",
     "dfrobot-fit0170-12v.ron",
     "dynamixel-xm430-w350-t.ron",
+    "dynatect-efs16.ron",
     "esp32-devkitc.ron",
     "feetech-sts3215-12v.ron",
     "feetech-sts3215-7v4.ron",
