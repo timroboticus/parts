@@ -1,0 +1,12 @@
+(
+    id: "skf-623-2z",
+    name: "623-2Z deep groove ball bearing, 3 x 10 x 4 mm",
+    manufacturer: "SKF",
+    datasheet: "https://uk.rs-online.com/web/p/ball-bearings/2850807",
+    notes: "Shielded on both sides. Carries 540 N turning (Cr) and 180 N at rest (C0r), radially. Its mass is not published: 1.6 g is an estimate from its size (steel rings and balls).",
+    mass_kg: 0.0016,
+    size_m: (0.010, 0.004, 0.010),
+    material: "steel",
+    pins: {},
+    model: Passive,
+)

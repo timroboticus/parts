@@ -1,0 +1,17 @@
+(
+    id: "pololu-d42v110f12",
+    name: "Pololu 12 V, 9 A step-down regulator (D42V110F12)",
+    manufacturer: "Pololu",
+    datasheet: "https://www.pololu.com/product/5677/specs",
+    notes: "Up to 60 V in, 12 V out, 9 A continuous at 42 V in (typical, limited by heat), under 0.3 mA quiescent well above 12 V in, 31.8 x 43.2 x 9.0 mm, 15 g. Estimates: 1.5 V dropout and 90 % efficiency, which the specs page doesn't give.",
+    mass_kg: 0.015,
+    size_m: (0.0318, 0.009, 0.0432),
+    material: "fr4",
+    pins: {
+        "VIN": PowerIn,
+        "OUT": PowerOut(Regulated(from: "VIN", output_v: 12.0, dropout_v: 1.5, max_current_a: 9.0,
+            quiescent_a: 0.0003, efficiency: Some(0.9))),
+    },
+    power: [(pin: "VIN", min_v: 13.5, max_v: 60.0, current_a: 0.0)],
+    model: Passive,
+)

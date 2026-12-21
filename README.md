@@ -11,6 +11,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `samsung-25r-2s1p-pack` | Battery | 2× INR18650-25R, 7.2 V nominal, 8.4 V full |
 | `lm2596-buck-5v` | Passive (regulator) | 4.5–40 V → 5 V, 2 A, ~80% efficient |
 | `pololu-d24v50f5` | Passive (regulator) | 6–38 V → 5 V, 5 A, ~90% efficient |
+| `pololu-d42v110f12` | Passive (regulator) | up to 60 V → 12 V, 9 A, **efficiency and dropout estimated** |
 | `raspberry-pi-5` | Computer | With Active Cooler; 2.8 W idle, 9.7 W busy, throttles from 80 °C, one camera port, 4 USB ports |
 | `raspberry-pi-zero-2-w` | Computer | 65 x 30 mm, 0.5 W idle, 2.5 W busy, one USB port, I2C and two GPIO pins listed |
 | `arducam-b0454-wide-usb` | Camera | 95° × 76°, USB, **colour calibration and mass estimated** |
@@ -36,6 +37,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `feetech-sts3215-7v4` | Servo | 1.91 N·m stall at 7.4 V, 52 rpm, 1:345, 55 g, for the Open Duck Mini |
 | `waveshare-bus-servo-adapter-a` | ServoAdapter | USB-C to servo bus, for 9 to 12.6 V, **height estimated** |
 | `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
+| `skf-623-2z` | Passive (bearing) | 3 x 10 x 4 mm, 180 N at rest, **mass estimated** |
 | `robotis-fr12-h101` | Passive (frame) | Holds an X430 servo on both sides, **mass estimated** |
 | `waveshare-usb-can-a` | CanAdapter | One bus, up to 1 Mbps |
 | `anker-a7516-usb-hub` | UsbHub | 4 ports |
@@ -51,8 +53,8 @@ Every material has `heat` and `strength`, and parts have `limits` where their ma
 the engine's estimates for that kind of part count (see "Heat and damage" in its README). `source` and `notes` say which numbers are
 estimates.
 
-Materials (`catalog/materials.ron`): rubber, ABS, PLA, aluminium 6061, steel, plywood, concrete, FR-4,
-satin vinyl flooring (with reflections, for cameras).
+Materials (`catalog/materials.ron`): rubber, rubber for finger pads (friction 0.5 against household things), ABS, PLA, TPU, aluminium 6061, steel, plywood, concrete, FR-4, PVC (the
+insulation of cables), satin vinyl flooring (with reflections, for cameras).
 
 ## Public API
 
