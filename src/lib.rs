@@ -48,6 +48,7 @@ files!(
     "robotis-u2d2.ron",
     "samsung-25r-2s1p-pack.ron",
     "skf-623-2z.ron",
+    "skf-626-2z.ron",
     "spektrum-6s-4000mah-30c.ron",
     "tb6612fng-carrier.ron",
     "vex-omni-wheel-4in.ron",

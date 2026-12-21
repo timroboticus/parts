@@ -1,0 +1,12 @@
+(
+    id: "skf-626-2z",
+    name: "626-2Z deep groove ball bearing, 6 x 19 x 6 mm",
+    manufacturer: "SKF",
+    datasheet: "https://uk.rs-online.com/web/p/ball-bearings/2867849",
+    notes: "Shielded on both sides. Carries 2.34 kN turning (C) and 950 N at rest (C0), radially (RS, Kramp). 8.8 g from a generic 626 datasheet (electrokit) and Motion's 0.02 lb; SKF's own mass was not found.",
+    mass_kg: 0.0088,
+    size_m: (0.019, 0.006, 0.019),
+    material: "steel",
+    pins: {},
+    model: Passive,
+)

@@ -39,6 +39,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `waveshare-bus-servo-adapter-a` | ServoAdapter | USB-C to servo bus, for 9 to 12.6 V, **height estimated** |
 | `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
 | `skf-623-2z` | Passive (bearing) | 3 x 10 x 4 mm, 180 N at rest, **mass estimated** |
+| `skf-626-2z` | Passive (bearing) | 6 x 19 x 6 mm, 950 N at rest, 8.8 g |
 | `robotis-fr12-h101` | Passive (frame) | Holds an X430 servo on both sides, **mass estimated** |
 | `waveshare-usb-can-a` | CanAdapter | One bus, up to 1 Mbps |
 | `anker-a7516-usb-hub` | UsbHub | 4 ports |
