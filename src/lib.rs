@@ -24,6 +24,7 @@ files!(
     "esp32-devkitc.ron",
     "feetech-sts3215-12v.ron",
     "feetech-sts3215-7v4.ron",
+    "feetech-sts3250.ron",
     "gy-521-mpu6050.ron",
     "hc-sr04.ron",
     "hiwonder-im10a.ron",

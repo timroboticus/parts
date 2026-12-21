@@ -35,6 +35,7 @@ behaviour (`Model`) and checks how parts are wired.
 | `robotis-u2d2` | ServoAdapter | USB to servo bus, no power |
 | `feetech-sts3215-12v` | Servo | 2.94 N·m stall at 12 V, 45 rpm, 1:345, 55 g, for the SO-101 arm, and in its wheel mode for LeKiwi's wheels |
 | `feetech-sts3215-7v4` | Servo | 1.91 N·m stall at 7.4 V, 52 rpm, 1:345, 55 g, for the Open Duck Mini |
+| `feetech-sts3250` | Servo | 4.9 N·m stall at 12 V, 1.57 N·m rated, 75 rpm, 1:345, 74.5 g, aluminium, the frame of the STS3215, for the humanoid's grippers |
 | `waveshare-bus-servo-adapter-a` | ServoAdapter | USB-C to servo bus, for 9 to 12.6 V, **height estimated** |
 | `nsk-6806zz` | Passive (bearing) | 30 x 42 x 7 mm, 3650 N at rest |
 | `skf-623-2z` | Passive (bearing) | 3 x 10 x 4 mm, 180 N at rest, **mass estimated** |
