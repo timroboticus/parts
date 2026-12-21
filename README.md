@@ -53,7 +53,7 @@ Every material has `heat` and `strength`, and parts have `limits` where their ma
 the engine's estimates for that kind of part count (see "Heat and damage" in its README). `source` and `notes` say which numbers are
 estimates.
 
-Materials (`catalog/materials.ron`): rubber, rubber for finger pads (friction 0.5 against household things), ABS, PLA, TPU, aluminium 6061, steel, plywood, concrete, FR-4, PVC (the
+Materials (`catalog/materials.ron`): rubber, rubber for finger pads (friction 0.5 against household things), ABS, PLA, TPU, aluminium 6061, steel, plywood, concrete, FR-4, nylon 66 (cable ties), PVC (the
 insulation of cables), satin vinyl flooring (with reflections, for cameras).
 
 ## Public API
