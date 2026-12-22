@@ -8,6 +8,7 @@
     size_m: (0.070, 0.037, 0.056),
     material: "abs",
     pins: { "+": PowerOut(Battery) },
+    tolerance: (internal_resistance: 0.25, capacity_fade: 0.05, source: "estimates: neither cells nor resistance are published"),
     model: Battery(
         series: 3,
         parallel: 2,

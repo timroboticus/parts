@@ -97,3 +97,36 @@ fn materials_know_heat_and_strength() {
         assert!((0.0..1.0).contains(&strength.endurance), "{id}: endurance");
     }
 }
+
+#[test]
+fn tolerances_are_sane() {
+    let catalog = parts::catalog();
+    for (id, material) in &catalog.materials {
+        let (low, high) = material.friction_range();
+        assert!(
+            0.0 < low && low <= material.friction && material.friction <= high && high < 2.0,
+            "{id}: friction range"
+        );
+        assert!((0.0..0.2).contains(&material.density_tolerance()), "{id}");
+    }
+    for (id, part) in &catalog.parts {
+        let t = part.tolerance();
+        for share in [
+            t.torque_constant,
+            t.winding_resistance,
+            t.friction,
+            t.gear_efficiency,
+            t.internal_resistance,
+            t.capacity_fade,
+        ] {
+            assert!((0.0..0.5).contains(&share), "{id}: {t:?}");
+        }
+        assert!((0.0..0.05).contains(&t.zero_offset_rad), "{id}: zero");
+        if let Some(given) = &part.tolerance {
+            assert!(
+                !given.source.is_empty(),
+                "{id}: where the tolerance is from"
+            );
+        }
+    }
+}

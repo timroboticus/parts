@@ -9,6 +9,7 @@
     material: "abs",
     pins: { "+": PowerOut(Battery) },
     limits: (max_c: Some(60.0)),
+    tolerance: (internal_resistance: 0.15, capacity_fade: 0.03, source: "estimates: 17 mOhm per cell is a typical value, and cells of a batch differ by about a tenth in resistance; a few percent in capacity, which the datasheet gives as typical, not least"),
     model: Battery(
         series: 2,
         parallel: 1,

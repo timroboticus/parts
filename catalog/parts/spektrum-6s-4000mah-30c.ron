@@ -8,6 +8,7 @@
     size_m: (0.043, 0.043, 0.140),
     material: "abs",
     pins: { "+": PowerOut(Battery) },
+    tolerance: (internal_resistance: 0.3, capacity_fade: 0.05, source: "estimates: LiPo packs differ much in resistance, and their capacity is a typical value"),
     model: Battery(
         series: 6,
         parallel: 1,

@@ -9,6 +9,7 @@
     material: "abs",
     pins: { "+": PowerOut(Battery) },
     limits: (max_c: Some(60.0)),
+    tolerance: (internal_resistance: 0.2, capacity_fade: 0.02, source: "the datasheet gives 2500 mAh typical and 2450 mAh least, and DC impedance of at most 30 mOhm; the spread of resistance is an estimate"),
     model: Battery(
         series: 2,
         parallel: 1,

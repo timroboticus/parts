@@ -16,6 +16,7 @@
         "I2C": I2c(address: None, level: Fixed(high_v: 3.3, max_in_v: 3.6, min_high_v: 2.0)),
     },
     power: [(pin: "VIN", min_v: 10.0, max_v: 25.2, current_a: 0.03)],
+    tolerance: (gear_efficiency: 0.03, zero_offset_rad: 0.005, source: "estimates: the efficiency of a 15:1 planetary gear differs by a few percent, and a magnetic encoder calibrated against the joint stop keeps its zero within about 0.3 degrees"),
     model: JointDrive(
         motor_supply: "VIN",
         motor: "OUT",

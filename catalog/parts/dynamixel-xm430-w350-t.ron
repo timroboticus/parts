@@ -10,6 +10,7 @@
     pins: { "VIN": PowerIn, "BUS": ServoBus },
     power: [(pin: "VIN", min_v: 10.0, max_v: 14.8, current_a: 0.04)],
     limits: (shuts_off_c: Some(80.0)),
+    tolerance: (torque_constant: 0.1, winding_resistance: 0.1, friction: 0.3, zero_offset_rad: 0.01, source: "estimates: the e-Manual gives no tolerances, and the current without load is itself an estimate; the zero within half a degree, as its horn is keyed"),
     model: Servo(
         supply: "VIN",
         bus: "BUS",

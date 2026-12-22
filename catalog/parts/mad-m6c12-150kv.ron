@@ -8,6 +8,7 @@
     size_m: (0.072, 0.0334, 0.072),
     material: "steel",
     pins: { "M": Motor },
+    tolerance: (torque_constant: 0.05, winding_resistance: 0.1, friction: 0.3, source: "estimates: the torque constant follows from KV, which motors of a batch keep within a few percent; resistance from a retailer, current without load from a retailer"),
     model: BrushlessMotor(
         torque_constant_nm_per_a: 0.0551,
         kv_rpm_per_v: 150.0,
