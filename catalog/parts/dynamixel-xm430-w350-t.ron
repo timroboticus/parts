@@ -3,7 +3,7 @@
     name: "DYNAMIXEL XM430-W350-T servo",
     manufacturer: "ROBOTIS",
     datasheet: "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/",
-    notes: "From the e-Manual, at 12 V: 82 g, 353.5:1, metal gears, 4.1 N·m and 2.3 A stalled, 46 rpm, 4096 counts per turn, 40 mA standby. Its shaft takes 40 N sideways (10 mm from the horn) and 20 N along it: let bearings carry more. Estimates, as nothing is published: 0.15 A when it turns freely, and 0.003 kg m2 of the rotor as felt through the gears. Not modelled: 0.25 degrees of backlash, time on the bus, heat. Tells its temperature, and lets go at 80 C: the standard setting of its family.",
+    notes: "From the e-Manual, at 12 V: 82 g, 353.5:1, metal gears, 4.1 N·m and 2.3 A stalled, 46 rpm, 4096 counts per turn, 40 mA standby. Its shaft takes 40 N sideways (10 mm from the horn) and 20 N along it: let bearings carry more. Estimates, as nothing is published: 0.15 A when it turns freely, and 0.003 kg m2 of the rotor as felt through the gears. Backlash 0.25 degrees. On the bus: 57 600 bit/s as it comes; in protocol 2.0 a write of the goal position is 16 bytes and its status 11, a read of the present position 14 and its status 15. Tells its temperature, and lets go at 80 C: the standard setting of its family.",
     mass_kg: 0.082,
     size_m: (0.0285, 0.0465, 0.034),
     material: "aluminium-6061",
@@ -21,5 +21,8 @@
         counts_per_rev: 4096.0,
         inertia_kg_m2: 0.003,
         thermometer: true,
+        baud: Some(57600.0),
+        bus_bytes: Some((27.0, 29.0)),
+        backlash_deg: Some(0.25),
     ),
 )

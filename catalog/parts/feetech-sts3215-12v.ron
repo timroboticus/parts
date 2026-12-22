@@ -3,7 +3,7 @@
     name: "STS3215 bus servo, 12 V, 1:345 (C018, C047)",
     manufacturer: "Feetech",
     datasheet: "https://files.seeedstudio.com/products/Feetech/108090003_FEETECH_ST-3215-C047-Datasheet.pdf",
-    notes: "From the C047's datasheet, at 12 V: 45.2 x 24.7 x 35 mm, 55 g, 2.94 N·m and 2.7 A stalled, 45 rpm and 0.18 A without load (10 % tolerance), 30 mA idle, 4096 counts per turn on the shaft. Shops give the C018 the same numbers; its own datasheet was not found. Rated for 0.98 N·m for long. Inertia of 0.028 kg m2 as felt at the shaft: measured (github.com/Rhoban/bam), as is its dry friction of 0.2 N·m, which follows here from the current without load. The case is really PA with glass fibre. Not modelled: 0.5 to 0.9 degrees of backlash, a dead zone of up to 10 counts, its protection (20 % torque after 2 s above 80 %, off above 70 C), time on the bus, heat. Lets go above 70 C, and tells its temperature.",
+    notes: "From the C047's datasheet, at 12 V: 45.2 x 24.7 x 35 mm, 55 g, 2.94 N·m and 2.7 A stalled, 45 rpm and 0.18 A without load (10 % tolerance), 30 mA idle, 4096 counts per turn on the shaft. Shops give the C018 the same numbers; its own datasheet was not found. Rated for 0.98 N·m for long. Inertia of 0.028 kg m2 as felt at the shaft: measured (github.com/Rhoban/bam), as is its dry friction of 0.2 N·m, which follows here from the current without load. The case is really PA with glass fibre. On the bus: 1 Mbit/s as it comes (Feetech's default); a write of angle, time and speed is 13 bytes and its answer 6, a read of the angle 8 bytes and its answer 8. Backlash 0.7 degrees, the middle of the 0.5 to 0.9 that shops give. Not modelled: a dead zone of up to 10 counts, its protection (20 % torque after 2 s above 80 %, off above 70 C). Lets go above 70 C, and tells its temperature.",
     mass_kg: 0.055,
     size_m: (0.0247, 0.0452, 0.035),
     material: "abs",
@@ -21,5 +21,8 @@
         counts_per_rev: 4096.0,
         inertia_kg_m2: 0.028,
         thermometer: true,
+        baud: Some(1000000.0),
+        bus_bytes: Some((19.0, 16.0)),
+        backlash_deg: Some(0.7),
     ),
 )

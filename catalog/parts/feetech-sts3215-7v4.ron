@@ -3,7 +3,7 @@
     name: "STS3215 bus servo, 7.4 V, 1:345 (C001)",
     manufacturer: "Feetech",
     datasheet: "https://files.seeedstudio.com/products/Feetech/108090023_STS3215-C001_Datasheet.pdf",
-    notes: "From the datasheet, at 7.4 V: 45.2 x 24.7 x 35 mm, 55 g, 19.5 kg cm (1.91 N·m) and 2.5 A stalled, 52 rpm and 0.15 A without load (10 % tolerance), 21 mA idle, 4096 counts per turn on the shaft. Rated for 5 kg cm (0.49 N·m) for long. Rated for 4 to 7.4 V: two full lithium cells give 8.4 V, with which the Open Duck Mini runs it, so that is the maximum here. Inertia of 0.026 kg m2 as felt at the shaft: measured (github.com/Rhoban/bam), as is a dry friction of 0.05 N·m; the current without load gives 0.12 here. The case is really PA with glass fibre. Not modelled: up to 0.5 degrees of backlash, its protection against overload and heat, time on the bus, heat. Lets go above 70 C, and tells its temperature.",
+    notes: "From the datasheet, at 7.4 V: 45.2 x 24.7 x 35 mm, 55 g, 19.5 kg cm (1.91 N·m) and 2.5 A stalled, 52 rpm and 0.15 A without load (10 % tolerance), 21 mA idle, 4096 counts per turn on the shaft. Rated for 5 kg cm (0.49 N·m) for long. Rated for 4 to 7.4 V: two full lithium cells give 8.4 V, with which the Open Duck Mini runs it, so that is the maximum here. Inertia of 0.026 kg m2 as felt at the shaft: measured (github.com/Rhoban/bam), as is a dry friction of 0.05 N·m; the current without load gives 0.12 here. The case is really PA with glass fibre. Not modelled: up to 0.5 degrees of backlash, its protection against overload and heat, time on the bus, heat. Lets go above 70 C, and tells its temperature. On the bus and backlash: as the 12 V one (1 Mbit/s, 19 and 16 bytes, 0.7 degrees).",
     mass_kg: 0.055,
     size_m: (0.0247, 0.0452, 0.035),
     material: "abs",
@@ -21,5 +21,8 @@
         counts_per_rev: 4096.0,
         inertia_kg_m2: 0.026,
         thermometer: true,
+        baud: Some(1000000.0),
+        bus_bytes: Some((19.0, 16.0)),
+        backlash_deg: Some(0.7),
     ),
 )
