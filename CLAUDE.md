@@ -7,7 +7,7 @@ This module follows the root `CLAUDE.md` (outside-in rule, conventions). Rules h
 
 ## Commands
 
-- `task check`: must pass before every commit (fmt, clippy, tests that parse and sanity-check
+- `go-task check`: must pass before every commit (fmt, clippy, tests that parse and sanity-check
   every file).
 
 ## Rules
