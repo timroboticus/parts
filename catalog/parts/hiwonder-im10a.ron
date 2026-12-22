@@ -3,7 +3,7 @@
     name: "IM10A 10-axis IMU with USB",
     manufacturer: "Hiwonder",
     datasheet: "https://wiki.hiwonder.com/projects/IMU-Module/en/latest/docs/1.User_Manual.html",
-    notes: "Up to 200 Hz, +-16 g, +-2000 dps. Noise densities from the RMS values at 100 Hz bandwidth (1 mg and 0.07 dps, the high ends). Tilt: the manual says 0.5 degrees moving and 0.1 still in its table, but 0.1 and 0.05 in its text; the table's moving value is used. Zero drift of the gyro (up to 1 dps) is not modelled. Powered over USB (12 mA), which is not counted. 5.7 g without its shell from a retailer. Size is an estimate.",
+    notes: "Up to 200 Hz, +-16 g, +-2000 dps. Noise densities from the RMS values at 100 Hz bandwidth (1 mg and 0.07 dps, the high ends). Tilt: the manual says 0.5 degrees moving and 0.1 still in its table, but 0.1 and 0.05 in its text; the table's moving value is used. Zero drift of the gyro: up to 1 dps, used as its bias's standard deviation, which errs on the side of more. Powered over USB (12 mA), which is not counted. 5.7 g without its shell from a retailer. Size is an estimate.",
     mass_kg: 0.0057,
     size_m: (0.030, 0.008, 0.030),
     material: "fr4",
@@ -16,5 +16,6 @@
         accel_noise_g_per_sqrt_hz: 0.0001,
         gyro_noise_dps_per_sqrt_hz: 0.007,
         tilt_error_deg: Some(0.5),
+        gyro_bias_dps: 1.0,
     ),
 )

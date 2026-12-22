@@ -3,7 +3,7 @@
     name: "BNO055 9-axis IMU breakout",
     manufacturer: "Adafruit",
     datasheet: "https://cdn-shop.adafruit.com/datasheets/BST_BNO055_DS000_12.pdf",
-    notes: "Board: 20 x 27 x 4 mm, 3 g, address 0x28 (adafruit.com/product/2472). Chip, from Bosch's datasheet: works out its own attitude 100 times per second, 12.3 mA, gyro up to 2000 degrees/s with 0.014 degrees/s per root Hz, accelerometer with 150 micro-g per root Hz and 4 g in that mode. The datasheet gives no error for its tilt: 1 degree is an estimate. Not modelled: the gyro's offset of 1 to 3 degrees/s, which it calibrates away, and sudden wrong readings, which the Open Duck Mini's software filters. Works up to 85 C.",
+    notes: "Board: 20 x 27 x 4 mm, 3 g, address 0x28 (adafruit.com/product/2472). Chip, from Bosch's datasheet: works out its own attitude 100 times per second, 12.3 mA, gyro up to 2000 degrees/s with 0.014 degrees/s per root Hz, accelerometer with 150 micro-g per root Hz and 4 g in that mode. The datasheet gives no error for its tilt: 1 degree is an estimate. Bias from the datasheet, typical values: zero-rate offset 1 degree/s (3 at most) and 0.015 degrees/s per K, zero-g offset 80 mg and 1 mg/K; the calibration that it runs by itself is not modelled, so its readings keep that bias. Not modelled: sudden wrong readings, which the Open Duck Mini's software filters. Works up to 85 C.",
     mass_kg: 0.003,
     size_m: (0.020, 0.004, 0.027),
     material: "fr4",
@@ -18,5 +18,9 @@
         accel_noise_g_per_sqrt_hz: 0.00015,
         gyro_noise_dps_per_sqrt_hz: 0.014,
         tilt_error_deg: Some(1.0),
+        gyro_bias_dps: 1.0,
+        accel_bias_g: 0.08,
+        gyro_bias_dps_per_k: 0.015,
+        accel_bias_g_per_k: 0.001,
     ),
 )
