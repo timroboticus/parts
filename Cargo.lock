@@ -2337,8 +2337,8 @@ dependencies = [
 
 [[package]]
 name = "engine"
-version = "0.17.0"
-source = "git+https://github.com/timroboticus/engine?tag=v0.17.0#b9c8455e61c0fc6535bfb287de4179fe2d9c7667"
+version = "0.18.0"
+source = "git+https://github.com/timroboticus/engine?tag=v0.18.0#9969058ff1386516822ac90518fe838f309e15e0"
 dependencies = [
  "bevy",
  "bytemuck",
@@ -4005,7 +4005,7 @@ dependencies = [
 
 [[package]]
 name = "parts"
-version = "0.15.0"
+version = "0.16.0"
 dependencies = [
  "engine",
 ]
