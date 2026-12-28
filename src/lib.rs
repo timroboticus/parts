@@ -47,6 +47,8 @@ files!(
     "realsense-d435i.ron",
     "robotis-fr12-h101.ron",
     "robotis-u2d2.ron",
+    "robstride-05.ron",
+    "robstride-06.ron",
     "samsung-25r-2s1p-pack.ron",
     "skf-623-2z.ron",
     "skf-626-2z.ron",
